@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Core/Pipeline/VoiceTurnContext.cs" Link="VoiceTurnContext.cs" />
+    <Compile Include="../Core/Pipeline/SpeechActivityGate.cs" Link="SpeechActivityGate.cs" />
+    <Compile Include="../Core/Pipeline/TranscriptJournal.cs" Link="TranscriptJournal.cs" />
+    <Compile Include="../Core/Pipeline/VoiceAnswerRequest.cs" Link="VoiceAnswerRequest.cs" />
+    <Compile Include="../Core/Pipeline/VoiceScreenFollowUp.cs" Link="VoiceScreenFollowUp.cs" />
+    <Compile Include="../Core/Pipeline/VoiceQuestionGate.cs" Link="VoiceQuestionGate.cs" />
+    <Compile Include="../Core/UI/AnswerReadingState.cs" Link="AnswerReadingState.cs" />
+    <Compile Include="../Core/UI/MarkdownRenderer.cs" Link="MarkdownRenderer.cs" />
+    <Compile Include="../Core/Pipeline/VoiceTranscriptFilter.cs" Link="VoiceTranscriptFilter.cs" />
+    <Compile Include="../Core/Pipeline/ConversationHistory.cs" Link="ConversationHistory.cs" />
+    <Compile Include="../Core/Pipeline/AiClient.cs" Link="AiClient.cs" />
+  </ItemGroup>
+</Project>

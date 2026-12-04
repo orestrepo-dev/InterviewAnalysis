@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+InterviewOverlay/dist/
+InterviewOverlay/context-backups/
+InterviewOverlay/Core/appsettings.local.json
+InterviewOverlay/Core/candidate-profile.md
+InterviewOverlay/Core/company-profile.md
+.claude/
+.review-diagrams/
